@@ -1,4 +1,5 @@
 # Mockup Halaman Utama Cerahati
+![Halaman utama](https://github.com/Bay5/rumah-yatim-kel-9/blob/main/mockupCerahati.png)
 
 ## Dashboard
 ![Dashboard](https://github.com/user-attachments/assets/25a12b7c-848f-4afc-8c2b-8446c66cdd4e)
