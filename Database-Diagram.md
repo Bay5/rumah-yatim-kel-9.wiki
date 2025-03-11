@@ -1,6 +1,6 @@
 # Database Diagram
 ## Berikut merupakan database diagram : 
-![ERD](https://github.com/Bay5/rumah-yatim-kel-9/blob/main/ERD.png)
+![ERD](https://github.com/Bay5/rumah-yatim-kel-9/blob/main/images/ERD.png)
 
 ## Relasi Database
 
